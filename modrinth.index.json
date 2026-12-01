@@ -1,0 +1,643 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "1.1.0",
+  "name": "航空机甲×枪械×尸潮",
+  "summary": "Create 航空学 + 机甲 + TaCZ 枪械（生死狙击/EMX/Mobius 等枪包）+ 尸潮，MC 1.21.1 NeoForge",
+  "files": [
+    {
+      "path": "mods/Atlas-Lib-1.21.0-1.1.14.jar",
+      "hashes": {
+        "sha1": "8aa32c7595496206dcab266705489914565cc8f7",
+        "sha512": "386fde446c14ed0885f4c76190752c03419c76b2938afcdffdc7362851ecf406eef4ef0b24179971194eb27c4d60cf19b32327ad666e2d3d987de3dea8848b5f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/G6VHtQr4/versions/bpOrAZJe/Atlas-Lib-1.21.0-1.1.14.jar"
+      ],
+      "fileSize": 93183
+    },
+    {
+      "path": "mods/Blood N' Particles v1.4.0 - NeoForge 1.21.1.jar",
+      "hashes": {
+        "sha512": "3e0010b701824acc29aa39dec5601303257c6ba719234100b42c8c203c49faaba570a84220ee842036af1f0b2b7073c5e6f1ef21973cf3133827de0068c9bbea",
+        "sha1": "d5b1c319795779faa1b1c09287541aad54145163"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/GMc9eFJe/versions/Qzygmveo/Blood%20N%27%20Particles%20v1.4.0%20-%20NeoForge%201.21.1.jar"
+      ],
+      "fileSize": 854676
+    },
+    {
+      "path": "mods/CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar",
+      "hashes": {
+        "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8",
+        "sha512": "d0c3aaec18536751575a47d50510685fa9bfd9f6d8dcade4031a050c20b0f1ff8e5cb8277320d968477e6726d5fbf5422a849db9dd4899b98562d0f6e07314e1"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/m0oRwcZx/versions/rZdpFGSR/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar"
+      ],
+      "fileSize": 139528
+    },
+    {
+      "path": "mods/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "hashes": {
+        "sha1": "c9981cf323d5e0fd49387ad20dafec1f58b2c88d",
+        "sha512": "4d969c457a01e49a242ebc03112031bd338be08fc4ab36540b222b0a64e72a778a6534ad2be7c5cf72a5a74e1ce58e66e2999957f68c189c868dbc48bef44708"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar"
+      ],
+      "fileSize": 1346730
+    },
+    {
+      "path": "mods/ParCool-1.21.1-4.0.2.0.jar",
+      "hashes": {
+        "sha512": "9616bfac6f6385dbb4de46a2db1d0220911cf066559f10aa89b8391412dae9a15faa505626198981233dafd4dd7a37845003143b94eb618ca15643ea33b4fc9b",
+        "sha1": "34f1f737127c523c2f228557caac1b1c14edf0c1"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Fsvx2bdR/versions/kMBO0X7s/ParCool-1.21.1-4.0.2.0.jar"
+      ],
+      "fileSize": 1265497
+    },
+    {
+      "path": "mods/The-Hordes-1.21.1-1.6.3f.jar",
+      "hashes": {
+        "sha512": "af5c1782f8d3a605322bf9f65fdbffa8080b3d272feaa91dd7609c7d485c89a81f2cefb46cf99502a17372bf6ea4a4cfc2a060a8b52b29a7c458d16696534471",
+        "sha1": "bc3cdd74ff52a03e60fdf93ec1e20156ff0d3201"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/O3HDffUR/versions/gdHByusK/The-Hordes-1.21.1-1.6.3f.jar"
+      ],
+      "fileSize": 449531
+    },
+    {
+      "path": "mods/aeronauticscompat-1.1.3.jar",
+      "hashes": {
+        "sha512": "405b7d581a967181c9de1289e0e6b2469b510e5a486cef5225f8b64cbdec37bd7786f9d598ef29b26587d5f7a390823708552bab6ab0163c7bae36a29d5e77fc",
+        "sha1": "4d1aea2d6e27705e284d4603aa3422d84464e406"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/aLVC5usA/versions/j10zlI9h/aeronauticscompat-1.1.3.jar"
+      ],
+      "fileSize": 43764
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "hashes": {
+        "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+        "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+      ],
+      "fileSize": 584731
+    },
+    {
+      "path": "mods/champions-neoforge-21.1.1.7.jar",
+      "hashes": {
+        "sha512": "300cfebbce5f52c7855a31ea14f06febed5a12b6a7104c0310ec8a164a113b705ada40adfdd77ab8fda458092a2da5c7a952570546f857c6165dccc6ebb97d3a",
+        "sha1": "eb7a917f0b50481ece21ec49b3640c0494546bc0"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/VJZc5cJx/versions/OQnVOM7w/champions-neoforge-21.1.1.7.jar"
+      ],
+      "fileSize": 589466
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "hashes": {
+        "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+        "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
+      ],
+      "fileSize": 1163890
+    },
+    {
+      "path": "mods/combat_roll-neoforge-2.0.6+1.21.1.jar",
+      "hashes": {
+        "sha1": "8b9676996e2b49520ac29d92e6068089c5f40baa",
+        "sha512": "2f75b0865c6f342bc7f0fe8abb6e161befae64dd23ad73bc2ed5b6aa892055ee886d63d061afa9323f3056c5ba39621226b712d2435168c5fb8f856cebd27c16"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/wGKYL7st/versions/FT7t1n1a/combat_roll-neoforge-2.0.6%2B1.21.1.jar"
+      ],
+      "fileSize": 193381
+    },
+    {
+      "path": "mods/crawl-0.14.9.jar",
+      "hashes": {
+        "sha1": "8a913cb5ef0f83721965db5b9013a21d069ef550",
+        "sha512": "621c9e5285ada13d3855101497e28a23ffeb2d9299d71b7e1b7f1df0672eb69e8a24af777c9b80d4304d42d25bfca02dc1e578ac68d565daa0f92db2672ac109"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/H1JOVjhn/versions/AD7UZON8/crawl-0.14.9.jar"
+      ],
+      "fileSize": 35791
+    },
+    {
+      "path": "mods/crawlondemand-1.21-1.21.5-1.2.0+neoforge.jar",
+      "hashes": {
+        "sha1": "8aa13f9324597500f0740158c367c957f5221667",
+        "sha512": "d307705d4834d91b6c1fb975574bd30eaee67f71455466bb57ab4c23d2056044634e4f97e5fee1f983a7b1c761eb5a5a64e17669b67f8d497707bb088254859c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/wcXLQVhg/versions/HNDAAz4p/crawlondemand-1.21-1.21.5-1.2.0%2Bneoforge.jar"
+      ],
+      "fileSize": 26478
+    },
+    {
+      "path": "mods/create-1.21.1-6.0.10.jar",
+      "hashes": {
+        "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+        "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+      ],
+      "fileSize": 19123767
+    },
+    {
+      "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "hashes": {
+        "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+        "sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+      ],
+      "fileSize": 33133981
+    },
+    {
+      "path": "mods/createaddition-1.7.2.jar",
+      "hashes": {
+        "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+        "sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar"
+      ],
+      "fileSize": 1772844
+    },
+    {
+      "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "hashes": {
+        "sha512": "af43bdbceb4b3443833ee8e97ff7b516516c3bd785efb7e4fd6befb436f65964e53ead3bec77a45ef86ebb2d8057f9cd6c85fda2eff87707c2c7becd0e3c85fb",
+        "sha1": "93e12d7febbe8b032b8609a5994db90a928cf556"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar"
+      ],
+      "fileSize": 3155795
+    },
+    {
+      "path": "mods/createpropulsion-2.0.jar",
+      "hashes": {
+        "sha1": "7cabfb5e2b335db662e609eff2a37ae9d1a96d18",
+        "sha512": "dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar"
+      ],
+      "fileSize": 2184006
+    },
+    {
+      "path": "mods/dashpanels-2.1+neoforge1.21.1.jar",
+      "hashes": {
+        "sha1": "2d8b1f07b0ef3f24610324ec3e594edf356b8f36",
+        "sha512": "aecba4c55d94852919a2afb8aa717001900df8a5bac395ad5858545b4bdf95a8f37fd6ee99254746e65f0999fb30aaa2029fab13ca1efb82a0da9dccc718cd98"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/8592/505/dashpanels-2.1%2Bneoforge1.21.1.jar"
+      ],
+      "fileSize": 891155
+    },
+    {
+      "path": "mods/eh2.0-neoforge1.21.1.jar",
+      "hashes": {
+        "sha1": "1df6f4a37619799e4dd72769365b4e1234310500",
+        "sha512": "5b0b259d8eafedbb13b30f6d3002091fbbe2967a36fa63a692e7cef9f18f6d51961c91bf30ed70019e27f0cc136f6a9507bd8dbf7de21129d330ddb6040ce727"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/WzjqFyWg/versions/ObJh2tRg/eh2.0-neoforge1.21.1.jar"
+      ],
+      "fileSize": 52718
+    },
+    {
+      "path": "mods/fcarsenal-neoforge-1.21.1-1.12.1.jar",
+      "hashes": {
+        "sha1": "480002ca6e2aa2df54b721baa06c3887e422a895",
+        "sha512": "45ee968e1ac668c402bda07f19e7d211c7cda57cc2853268edec79f9e54d0bc05c7a6ece82258a81acb4d5c2b92f3da3a55b7868869ed2c33be7a79da2eacadf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9933/177/fcarsenal-neoforge-1.21.1-1.12.1.jar"
+      ],
+      "fileSize": 68996584
+    },
+    {
+      "path": "mods/goreandmore_redux-1.0.18-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "6be9d3a4dc974e79a374253e61b3bcb13fa085ff",
+        "sha512": "107267a6832d91f6de962c65a1d908411a743cc01c204af68705382f509c50c8eb4b42fc96bac97b3a86a053e015b8076a7c080f18f7d80a30e9120869952906"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9633/60/goreandmore_redux-1.0.18-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 639554
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "hashes": {
+        "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+        "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar"
+      ],
+      "fileSize": 7364729
+    },
+    {
+      "path": "mods/let-it-walk-propulsion-fix-0.1.1.jar",
+      "hashes": {
+        "sha512": "c5d7e63745a97c37410d0ff204401defb3d09a85bda1c47a18edeaf59827fbe0331f9945179149139e9c1eb6d40e295876660255d211f085e893f3fddbd3b6d3",
+        "sha1": "d021c296aed39447d15933aec1ed9a0be75d783a"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/eE9eJQ9A/versions/26rfOEL6/let-it-walk-propulsion-fix-0.1.1.jar"
+      ],
+      "fileSize": 83809
+    },
+    {
+      "path": "mods/let_it_walk-1.0.0.jar",
+      "hashes": {
+        "sha1": "dd12570531aa60466067c677ae0da29bb7200ca5",
+        "sha512": "4ebb8a41be7a06e3ac348dd8218dae5d00a17a4cace2d6a14cef4479c8bcaf1eede59b94a3988676662db280cd8b8a99bfaae520be47447b811fbd185b7dc890"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9867/986/let_it_walk-1.0.0.jar"
+      ],
+      "fileSize": 1177338
+    },
+    {
+      "path": "mods/lrtactical-neoforge-1.21.1-0.4.4.jar",
+      "hashes": {
+        "sha512": "f37b58057b8041d7531587b3868f835e188b9c91fdf389f35c873fdc8884ed92ccde87970070af1162305c9352c2717d8d1f57263a92d5ed99976261b411cd9a",
+        "sha1": "3131b5a815e02cc1c7eaaa4322797ff49e7b913e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AiwNM9O0/versions/8PKufdk5/lrtactical-neoforge-1.21.1-0.4.4.jar"
+      ],
+      "fileSize": 6622898
+    },
+    {
+      "path": "mods/melon_tacz_additions-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "hashes": {
+        "sha1": "a61142272850920286baf5cd27cf16afc6abe1e3",
+        "sha512": "ec8b8da25c2648b2dd5da9d37dc94969027938985b7b559bca058641ee79fae513b2c699c605639e2b81a5351af896d0c7fb53da485f7bdb1ea83139bd579575"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9715/419/melon_tacz_additions-neoforge-1.21.1-1.2.0-hotfix.jar"
+      ],
+      "fileSize": 129462
+    },
+    {
+      "path": "mods/octo-arms-2.0.0-beta.159-mc1.21.1.jar",
+      "hashes": {
+        "sha1": "ed0aa83444ec18dd0ccde6ac0344b44a07e56f81",
+        "sha512": "286a07e1c77786538931569bc8a48fac00f0bd63a5ec4ae9fc70f0eb2c8427bec73da0c38a95e5c518c4d25ac8479ded756b95c15cceee5fe9a99a2e2a704e30"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9749/722/octo-arms-2.0.0-beta.159-mc1.21.1.jar"
+      ],
+      "fileSize": 717780
+    },
+    {
+      "path": "mods/omni-display-1.5beta21.jar",
+      "hashes": {
+        "sha1": "9c444a04524f719fc89584dba9434501927db999",
+        "sha512": "58a760b50147177db972d5994a5f0f89ae6039f5acd392af4eddba099c89a2b942ec5b20af48d9b8321bade3133b3e24820fb74186daf16ce979b3ed21f43e02"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9219/225/omni-display-1.5beta21.jar"
+      ],
+      "fileSize": 4905301
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "hashes": {
+        "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+        "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+      ],
+      "fileSize": 203149
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "hashes": {
+        "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+        "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
+      ],
+      "fileSize": 1451120
+    },
+    {
+      "path": "mods/ragdoll-physics-neoforge-1.21.1-beta.jar",
+      "hashes": {
+        "sha1": "b6c922ac3b510f0d4906fac927fa01c7a3ed3581",
+        "sha512": "d2d6247f61a68c2b74d67c563b4dcebf83bfb899b7c0865fede488dd01cbfdb3a675c00a515b38ae2532f79ec095ed9b8c7158e33754d58b246aeedd08b5bdba"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/8413/415/ragdoll-physics-neoforge-1.21.1-beta.jar"
+      ],
+      "fileSize": 60420
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "hashes": {
+        "sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
+        "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"
+      ],
+      "fileSize": 12986135
+    },
+    {
+      "path": "mods/tacz-kill-feed-1.21.1-neoforge-1.0.0.jar",
+      "hashes": {
+        "sha1": "51ddca42e34c00d1d859d0a46c7b0392f190088e",
+        "sha512": "fef7e4f2e6691793578c5215025ddcb8a18cfd7012fb63b614e203b6cb337f288dae3ffcffdc0bbe8cc08bea6a378300635b4a84b83a346ec0acb4c0b362c1c4"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/8647/95/tacz-kill-feed-1.21.1-neoforge-1.0.0.jar"
+      ],
+      "fileSize": 10486
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "hashes": {
+        "sha512": "cd14c1a2711164353c400e620459ca82f3f890e641789e79fa3710eea727973b36a09ec7330652fd52cf92664c7bd867e3df49fadb390da052df0c136b658349",
+        "sha1": "760cfbbd52783213567d4d7b167caafd1654854b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SzzJttH8/versions/tJiZL0He/tacz-neoforge-1.21.1-1.2.0-hotfix.jar"
+      ],
+      "fileSize": 68558038
+    },
+    {
+      "path": "mods/tacz-tweaks-3.0.0-alpha.12+1.21.1-neoforge.jar",
+      "hashes": {
+        "sha1": "98409b065b0a1597c1be948cc1e121147d66bf00",
+        "sha512": "e406902b44129d1e8fdb9f8e5b82abcb37728fb187e156311fbac57b0f16d7e8161c52abd2053e842f2fb6f33446a44449a003309234de8e8c04e2f8e3181272"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/H8peNuJG/versions/yHf0OCxW/tacz-tweaks-3.0.0-alpha.12%2B1.21.1-neoforge.jar"
+      ],
+      "fileSize": 4346205
+    },
+    {
+      "path": "mods/walker-pistons-0.2.2.jar",
+      "hashes": {
+        "sha1": "fadc8be35370b9fde9eff62cd774a612cfb0accc",
+        "sha512": "6f1e9c4c9b23f2e096922ea8468b1b711dec31d5df9965d443b3c314d00693f421bf56f0e66e0a9ddec56bff46b69e8a805b217de04f541fde501821884af157"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9929/113/walker-pistons-0.2.2.jar"
+      ],
+      "fileSize": 302142
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "hashes": {
+        "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+        "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
+      ],
+      "fileSize": 1118651
+    },
+    {
+      "path": "tacz/WaT-0.4.1-Neo.zip",
+      "hashes": {
+        "sha1": "6b6033cdff9f5264b8384a87ba309e9ca8444387",
+        "sha512": "74429e64cf202e736ad731be83316f76096fc402ebae5f4f9f46ef14486402f00b9466566142d3b8afce48341cb2d4a0b79d8fbeca0a0a3fbebadbef09b6e334"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9741/139/WaT-0.4.1-Neo.zip"
+      ],
+      "fileSize": 14250419
+    },
+    {
+      "path": "tacz/[CC 0]生死狙击英雄级武器v1.4.1.zip",
+      "hashes": {
+        "sha1": "45a211f0977fd1517719d5ffc9e4e8d6e3e19557",
+        "sha512": "013d2ea97f2f13d5d7c6c96dcf0a75d5f1c6444f3a1d583c6f69a2f8ba58246aa4357925b2181659c1f8043be98002cbc310b4a3c005010a8892d19f084b215b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/8909/819/%5BCC%200%5D%E7%94%9F%E6%AD%BB%E7%8B%99%E5%87%BB%E8%8B%B1%E9%9B%84%E7%BA%A7%E6%AD%A6%E5%99%A8v1.4.1.zip"
+      ],
+      "fileSize": 2096036
+    },
+    {
+      "path": "tacz/[Tacz1.1.5+]EMX-Arms GunsPack ver1.1.5.zip.zip",
+      "hashes": {
+        "sha1": "c9ca1ae1f85c0dd4d492640cc6b8abbbe0608997",
+        "sha512": "a0887e36ab247ae5ecc9a3fd63ddf86e96323bf98389c7f2e169d1bc28216d285a4ff5584981c96e466128d0b31917c585faba835efc2d272ef42619f40a8f09"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/6519/193/%5BTacz1.1.5%2B%5DEMX-Arms%20GunsPack%20ver1.1.5.zip.zip"
+      ],
+      "fileSize": 15740212
+    },
+    {
+      "path": "tacz/[Tacz1.1.8+]MS-Mobius Gunspack v1.5.8.zip",
+      "hashes": {
+        "sha1": "5d75d83be25b8dedc5cae6e2b210053f47a5ca4c",
+        "sha512": "a8471e08c62f648c0ba387a89e665894f6c38eec0d2e8f1dae2bd82d94984a1b0fe5f0d023c2a4d161df3bddcd4427f6d8b7e620efe04b86f599f44024493070"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/8298/42/%5BTacz1.1.8%2B%5DMS-Mobius%20Gunspack%20v1.5.8.zip"
+      ],
+      "fileSize": 39843030
+    }
+  ],
+  "dependencies": {
+    "minecraft": "1.21.1",
+    "neoforge": "21.1.265"
+  }
+}
