@@ -4,10 +4,10 @@ Create 航空学 + Sable 物理 + Let it Walk 机甲 + TaCZ 枪械（生死狙�
 
 ## 给 AI / 脚本的说明（如何拿到整合包文件）
 
-本仓库是这个整合包的 **Modrinth 格式（.mrpack）源码**，内容与发布版 .mrpack 完全一致：
+本仓库是这个整合包的 **Modrinth 格式（.mrpack）源码**。清单与全部玩法配置与发布版 .mrpack 一致；仅一处差别：`overrides/config/hordes/assets/` 下尸潮 mod 自带的 15 张默认贴图和 1 个音效文件（约 95KB 二进制）因上传通道只收文本未能包含，不影响波次、感染等任何玩法配置。
 
 - `modrinth.index.json` —— 整合包清单：42 个文件（38 个 mod + 4 个枪包）的下载地址（Modrinth CDN / CurseForge forgecdn 直链）、SHA1/SHA512 校验值、依赖（Minecraft 1.21.1 + NeoForge 21.1.265）。
-- `overrides/` —— 需要随包落地的配置文件（键位 options.txt、尸潮波次表、布娃娃配置、中文安装说明）。
+- `overrides/` —— 需要随包落地的配置文件（键位 options.txt、尸潮完整配置含波次表、布娃娃配置、中文安装说明）。
 - `build.py` —— 组装脚本。
 
 生成可导入的整合包只需一步：
