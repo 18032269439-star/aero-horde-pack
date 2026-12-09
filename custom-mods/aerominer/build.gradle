@@ -1,0 +1,73 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+
+base { archivesName = 'aerominer' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run-client')
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        server {
+            server()
+            gameDirectory = project.file('run-server')
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+jar {
+    archiveBaseName = 'aerominer'
+    archiveVersion = project.version
+    manifest {
+        attributes([
+            'Specification-Title'     : 'aerominer',
+            'Specification-Vendor'    : 'adk',
+            'Specification-Version'   : '1',
+            'Implementation-Title'    : 'aerominer',
+            'Implementation-Version'  : project.version
+        ])
+    }
+}
+
+tasks.register('copyOutputJar', Copy) {
+    dependsOn jar
+    from(tasks.named('jar'))
+    into rootProject.projectDir
+    rename { "aerominer-${project.version}.jar" }
+}
+
+tasks.named('build') { finalizedBy copyOutputJar }
+
+
+repositories {
+    flatDir { dirs 'libs' }
+}
+
+dependencies {
+    // Create 6.0.10 and its bundled libs (Flywheel, Ponder/Catnip, Registrate); provided at runtime by the pack.
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "aerohordecure:infection_essence" }
+  ],
+  "result": {
+    "id": "aerohordecure:antidote_medium",
+    "count": 10
+  }
+}

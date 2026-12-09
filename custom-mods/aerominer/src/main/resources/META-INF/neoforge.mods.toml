@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="aerominer"
+version="1.0.1"
+displayName="航空采矿（数字型采矿机）"
+authors="adk"
+description='''为航空尸潮整合包移植的数字型采矿机（参考 Mekanism Digital Miner，MIT 协议）。可直接用机械动力应力（背面传动杆）驱动，也可用 FE 电力驱动。不依赖 Mekanism。'''
+
+[[dependencies.aerominer]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.265,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerominer]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerominer]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.10,6.1)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.aerominer]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.0,)"
+    ordering="NONE"
+    side="CLIENT"

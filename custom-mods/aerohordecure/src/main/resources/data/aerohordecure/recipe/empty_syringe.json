@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "N",
+    "G",
+    "N"
+  ],
+  "key": {
+    "N": { "item": "minecraft:iron_nugget" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "result": {
+    "id": "aerohordecure:empty_syringe",
+    "count": 1
+  }
+}

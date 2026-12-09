@@ -1,0 +1,12 @@
+{
+  "itemGroup.aerohordecure": "航空尸潮解毒",
+  "item.aerohordecure.infection_essence": "感染精华",
+  "item.aerohordecure.antidote_medium": "解毒剂培基",
+  "item.aerohordecure.empty_syringe": "空针筒",
+  "item.aerohordecure.antidote": "解毒剂",
+  "item.aerohordecure.antidote_syringe": "解毒针筒",
+  "item.aerohordecure.infection_essence.tooltip": "精英僵尸概率掉落；可炼成解毒剂培基",
+  "item.aerohordecure.antidote_medium.tooltip": "加骨粉可制成解毒剂",
+  "item.aerohordecure.antidote.tooltip": "需要注入针筒才能解毒",
+  "item.aerohordecure.antidote_syringe.tooltip": "按住右键注射以解除感染"
+}

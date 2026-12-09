@@ -4,23 +4,48 @@
 
 机械动力航空学 + Sable 物理 + Let it Walk 机甲 + TaCZ 枪械（生死狙击 / EMX 电磁 / MS-Mobius / Far Cry / Weapons and Tactics 枪包）+ The Hordes 尸潮 + Champions 星级精英 + Mutant Monsters 突变体，另含 JEI、Jade、精妙存储与背包、Xaero 地图、FTB 任务书、性能优化等常用模组。
 
+## 本仓库是什么
+
+本仓库是整合包 1.1.8 的**完整文件**：发布用的整合包文件、随包附带的全部配置和自制内容、以及两个自制模组的源代码。
+第三方模组和枪包（由清单从 Modrinth / CurseForge 下载的那些）不放在仓库里，安装时由启动器自动下载。
+
+### 目录结构
+
+```
+AeroHordePack-1.1.8.mrpack   发布版整合包文件（PCL 可直接导入），约 2.3 MB
+modrinth.index.json          整合包清单：66 个第三方文件的下载地址（Modrinth CDN / CurseForge 直链）、校验值、大小
+overrides/                   随整合包落地到游戏目录的文件（与 .mrpack 里的 overrides/ 一致）
+  options.txt                  预先排好的键位和设置（含击杀图标 Home / End 键位）
+  安装说明.txt                  游戏内中文安装说明
+  config/ftbquests/            FTB 任务书（8 章中文引导与进度任务）
+  config/gd656killicon/        六五六击杀图标配置（已默认关闭 TACZ 原版击杀音效）
+  config/hordes-common.toml    尸潮主配置
+  config/hordes/               尸潮数据包配置（波次、感染、解毒等）
+  config/ragdollmod.toml       布娃娃物理配置
+  mods/aerohordecure-1.0.4.jar 自制模组「航空尸潮解毒」：解毒剂系列物品、感染相关、火药/下界合金等配方
+  mods/aerominer-1.0.1.jar     自制模组「数字型采矿机」：应力/FE 供能的自动采矿机
+  resourcepacks/航空尸潮汉化补丁.zip  自制汉化补丁资源包：补全未汉化模组的简体中文（含按键绑定界面）
+  tacz/[CC 0]生死狙击英雄级武器v1.4.1.zip  修复版生死狙击枪包（补了 1.21.1 的兼容配方格式）
+custom-mods/                 两个自制模组的源代码（NeoForge 1.21.1，Gradle）
+  aerohordecure/               航空尸潮解毒 1.0.4 源码（含 3 个火药配方）
+  aerominer/                   数字型采矿机 1.0.1 源码
+build.py                     组装脚本：用仓库内容重新组装 .mrpack（输出 AeroHordePack-1.1.8.rebuilt.mrpack，不覆盖发布版）
+custom-files.sha256.txt      自制/修改过的二进制文件及发布版 .mrpack 的 SHA256 校验值
+```
+
+说明：
+- `overrides/config/hordes/` 里除了整合包实际附带的 3 个改动文件（波次表 `tables/default.json`、`immunity_items.json`、`infection_cures.json`）之外，
+  还放了尸潮模组自带的其余默认配置文本作为参考副本，方便查看；发布的 .mrpack 里没有这些参考副本，`build.py` 组装时会跳过它们。
+- 尸潮模组自带的贴图和音效没有放进仓库（属于第三方模组内容，游戏运行时由模组自己生成）。
+- 自制模组源码编译时需要的第三方依赖 jar（尸潮、机械动力、JEI 等）没有放进仓库，需要自己放进各自的 `libs/` 文件夹。
+
 ## 安装（PCL 启动器）
 
-把发布的 `AeroHordePack-1.1.8.mrpack` 拖进 PCL 窗口，或在「下载 → 整合包 → 导入」里选它。启动器会自动安装 NeoForge 21.1.265，并按清单下载全部模组和枪包。
+1. 下载仓库根目录的 `AeroHordePack-1.1.8.mrpack`（或在 Releases 页面下载 v1.1.8 附件）。
+2. 把它拖进 PCL 窗口，或在「下载 → 整合包 → 导入」里选它。
+3. 启动器会自动安装 NeoForge 21.1.265，并按清单下载全部第三方模组和枪包，同时放入 `overrides/` 里的配置和自制内容。
 
-## 本仓库是什么（给 AI / 脚本）
-
-本仓库是整合包的 Modrinth 格式（.mrpack）源码：
-
-- `modrinth.index.json` —— 整合包清单：66 个文件的下载地址（Modrinth CDN / CurseForge 直链）、SHA1/SHA512 校验值、文件大小、依赖。
-- `overrides/` —— 随包落地的配置文本（键位 options.txt、尸潮配置、FTB 任务书、击杀图标配置、中文安装说明）。
-- `custom-files.sha256.txt` —— 4 个自制/修改过的二进制文件的校验值（见下）。
-- `build.py` —— 组装脚本：`python3 build.py` → `AeroHordePack-1.1.8.mrpack`。
-
-**自制二进制文件不放在 git 里**（只含在发布的 .mrpack 的 `overrides/` 中）：
-`mods/aerohordecure-1.0.4.jar`（自制：解毒剂/火药配方）、`mods/aerominer-1.0.1.jar`（自制：数字型采矿机）、
-`resourcepacks/航空尸潮汉化补丁.zip`（汉化补丁）、`tacz/[CC 0]生死狙击英雄级武器v1.4.1.zip`（修复版枪包）。
-要用 `build.py` 自己组装，先把它们从发布的 .mrpack 里解出来放到对应位置，脚本会按 `custom-files.sha256.txt` 校验。
+也可以手动安装：先装好 NeoForge 21.1.265 的 1.21.1 实例，把 `overrides/` 里的内容复制到该实例的游戏目录，再按 `modrinth.index.json` 里的地址下载各个模组和枪包放到对应位置。
 
 ## 更新记录
 

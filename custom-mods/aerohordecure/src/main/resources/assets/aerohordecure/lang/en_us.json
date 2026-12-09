@@ -1,0 +1,12 @@
+{
+  "itemGroup.aerohordecure": "Aero Horde Cure",
+  "item.aerohordecure.infection_essence": "Infection Essence",
+  "item.aerohordecure.antidote_medium": "Antidote Medium",
+  "item.aerohordecure.empty_syringe": "Empty Syringe",
+  "item.aerohordecure.antidote": "Antidote",
+  "item.aerohordecure.antidote_syringe": "Antidote Syringe",
+  "item.aerohordecure.infection_essence.tooltip": "Dropped by champion zombies; refine into antidote medium",
+  "item.aerohordecure.antidote_medium.tooltip": "Combine with bone meal to make antidote",
+  "item.aerohordecure.antidote.tooltip": "Must be loaded into a syringe to cure infection",
+  "item.aerohordecure.antidote_syringe.tooltip": "Hold right-click to inject and clear infection"
+}

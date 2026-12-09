@@ -1,0 +1,15 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "tag": "minecraft:coals" },
+    { "tag": "minecraft:coals" },
+    { "item": "minecraft:bone_meal" },
+    { "item": "minecraft:bone_meal" }
+  ],
+  "results": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 4
+    }
+  ]
+}

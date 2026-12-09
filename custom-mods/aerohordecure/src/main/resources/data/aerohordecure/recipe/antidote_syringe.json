@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "aerohordecure:empty_syringe" },
+    { "item": "aerohordecure:antidote" }
+  ],
+  "result": {
+    "id": "aerohordecure:antidote_syringe",
+    "count": 1
+  }
+}

@@ -2,3 +2,4 @@ bda8fe01183212c06e8f8315b1fd8d8274decac5dddc55495b59222f2f6e4232  overrides/mods
 682f9426cd2f6675f8213da6eb08d3357b8b3a2211e16661c2f0199c3c339484  overrides/mods/aerominer-1.0.1.jar  (75283 bytes)
 7eff602082187805135ae2170d193a48cc15db010e6a9edc9d3a5d2ca32e4d67  overrides/resourcepacks/航空尸潮汉化补丁.zip  (110407 bytes)
 a5cebea08e5ac7639500c3f8b5ac70f580530556bc3dd780c2fe950035e512df  overrides/tacz/[CC 0]生死狙击英雄级武器v1.4.1.zip  (2128880 bytes)
+798f7eb52f14066889ccbbbd70667db9e8a74256b869968915bfa93bd9188339  AeroHordePack-1.1.8.mrpack  (2321057 bytes)

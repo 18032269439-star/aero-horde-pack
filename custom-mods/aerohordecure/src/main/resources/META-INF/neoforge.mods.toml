@@ -1,0 +1,45 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="aerohordecure"
+version = "1.0.4"
+displayName="航空尸潮解毒"
+authors="adk"
+description='''为航空尸潮整合包提供感染精华、解毒剂培基、解毒剂、空针筒与解毒针筒；精英僵尸掉落精华；仅注射解毒针可解除 The Hordes 感染；感染概率随世界天数从 0% 线性升至 75%（100 天封顶）。'''
+
+[[dependencies.aerohordecure]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.265,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerohordecure]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerohordecure]]
+    modId="hordes"
+    type="required"
+    versionRange="[1.6.3,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerohordecure]]
+    modId="create"
+    type="optional"
+    versionRange="[6.0.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aerohordecure]]
+    modId="champions"
+    type="optional"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"

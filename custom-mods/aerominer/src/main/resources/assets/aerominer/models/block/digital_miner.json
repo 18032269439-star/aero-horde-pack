@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "create:block/brass_casing",
+    "north": "aerominer:block/digital_miner_front",
+    "south": "aerominer:block/digital_miner_back",
+    "east": "aerominer:block/digital_miner_side",
+    "west": "aerominer:block/digital_miner_side",
+    "up": "aerominer:block/digital_miner_top",
+    "down": "create:block/brass_casing"
+  }
+}
