@@ -1,0 +1,203 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_diesel"
+	group: ""
+	icon: {
+		id: "createdieselgenerators:diesel_engine"
+	}
+	id: "894416FB0DA0AAEC"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "53B51168C6454433"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "4A29734038336523"
+					type: "item"
+					item: {
+						id: "create:fluid_pipe"
+						count: 1L
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "184CA52C6F2E1380"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+		{
+			id: "CAE503686AC10325"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "E0D741BC6A5EBE9D"
+					type: "item"
+					item: {
+						id: "create:fluid_tank"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "046C29BE70A36E4E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+		{
+			id: "A64E2AC621E54C4B"
+			x: 4.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "5AFBE6D0C0BDC9A2"
+					type: "item"
+					item: {
+						id: "create:mechanical_pump"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A4AF9BAEE7B35F92"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"53B51168C6454433"
+				"810DB856BC7C3D69"
+			]
+		}
+		{
+			id: "D7D7A11DFC577155"
+			x: 6.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "4B87CC7DCCD06E28"
+					type: "item"
+					item: {
+						id: "createdieselgenerators:plant_oil_bucket"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "29DABACC918356F5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"E60DAE5FFBFD1E0E"
+				"C33D529586A8BB3D"
+			]
+		}
+		{
+			id: "078EACB982B2A46F"
+			x: 2.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "8FF9D5B9A572CE5E"
+					type: "item"
+					item: {
+						id: "createdieselgenerators:engine_piston"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8A883A833BB43278"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"2EBE9B401A54744E"
+			]
+		}
+		{
+			id: "70469245EEA02ABB"
+			x: 4.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "B27CEEB7CC723598"
+					type: "item"
+					item: {
+						id: "createdieselgenerators:diesel_engine"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2DFBAF722B8E39CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			dependencies: [
+				"078EACB982B2A46F"
+				"CAE503686AC10325"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "3FB4C21E938C34B9"
+			x: 6.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "2C5DD1921C840B42"
+					type: "item"
+					item: {
+						id: "createdieselgenerators:bulk_fermenter"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "9BBDD9CF2D194FB5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+				"CAE503686AC10325"
+			]
+		}
+	]
+}

@@ -1,0 +1,114 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_aero"
+	group: ""
+	icon: {
+		id: "create:propeller"
+	}
+	id: "5632C2975CCF8AD5"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "69D41312D8993309"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "E59DE10B5A4B7616"
+					type: "item"
+					item: {
+						id: "create:propeller"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "FF02132A7CF13FC4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+		{
+			id: "0D7AD401BC16AC6A"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "DC1AF42C9BAFCEE4"
+					type: "item"
+					item: {
+						id: "create:encased_fan"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B5DD17F01B6AB9A4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"69D41312D8993309"
+				"F8CA5461AFE346F8"
+				"2EBE9B401A54744E"
+			]
+		}
+		{
+			id: "1BD16689A8A27059"
+			x: 4.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "F305C49A5B70677C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5BB95821D1781EFF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			dependencies: [
+				"0D7AD401BC16AC6A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "684A956F95E4A7D0"
+			x: 4.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "4F15FFB16C74EBD0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "81512133363D2548"
+					type: "xp"
+					xp: 40
+				}
+			]
+			dependencies: [
+				"69D41312D8993309"
+			]
+		}
+	]
+}

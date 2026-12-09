@@ -1,0 +1,119 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_guns"
+	group: ""
+	icon: {
+		id: "tacz:gun_smith_table"
+	}
+	id: "46E9684D2988C7E8"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C19EA555DE93D37B"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "FAB850BEA8C5529D"
+					type: "item"
+					item: {
+						id: "tacz:gun_smith_table"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "65C5D1B80D617FD2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			dependencies: [
+				"358B07E61A9062BC"
+			]
+		}
+		{
+			id: "751980F83F810F5E"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "1417C69BE75E5E40"
+					type: "item"
+					item: {
+						id: "tacz:ammo_box"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "161F6E975AF25A29"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"C19EA555DE93D37B"
+			]
+		}
+		{
+			id: "FF3524A0851DADDE"
+			x: 4.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "E398EE09ECD5FBDB"
+					type: "item"
+					item: {
+						id: "tacz:workbench_a"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "05DF1F266C9A18E3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"751980F83F810F5E"
+			]
+		}
+		{
+			id: "68F0C988B32B4E1D"
+			x: 2.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "CB010D931B8EC5E2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "AF1837695168F718"
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1L
+					}
+					count: 16L
+				}
+			]
+			dependencies: [
+				"C19EA555DE93D37B"
+			]
+			shape: "hexagon"
+		}
+	]
+}

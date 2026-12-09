@@ -1,0 +1,282 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_create"
+	group: ""
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "318744862B63BBF8"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "F1C20BC3429B12B7"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "E0132E43BA0F3F4E"
+					type: "item"
+					item: {
+						id: "create:andesite_alloy"
+						count: 1L
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "76741F3FBDCC46C2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"358B07E61A9062BC"
+			]
+		}
+		{
+			id: "2EBE9B401A54744E"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "F95824FA03A210BA"
+					type: "item"
+					item: {
+						id: "create:shaft"
+						count: 1L
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1420D51540F893A0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+			]
+		}
+		{
+			id: "810DB856BC7C3D69"
+			x: 4.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "10647D68A3999E85"
+					type: "item"
+					item: {
+						id: "create:cogwheel"
+						count: 1L
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "90987666C2BF5E8F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"2EBE9B401A54744E"
+			]
+		}
+		{
+			id: "41A644193D7D05A6"
+			x: 4.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "7F3756425B702476"
+					type: "item"
+					item: {
+						id: "create:hand_crank"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "807991F0D0F02AFF"
+					type: "item"
+					item: {
+						id: "create:water_wheel"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+			]
+		}
+		{
+			id: "F8CA5461AFE346F8"
+			x: 6.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "636F6D066D541DA4"
+					type: "item"
+					item: {
+						id: "create:andesite_casing"
+						count: 1L
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "FDB6FB5BD2ECE944"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+			]
+		}
+		{
+			id: "C33D529586A8BB3D"
+			x: 8.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "4D01FBEB14155ABC"
+					type: "item"
+					item: {
+						id: "create:basin"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "27ED637CBA53AB20"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+			]
+		}
+		{
+			id: "E60DAE5FFBFD1E0E"
+			x: 10.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "D5DE275FE2B9D30A"
+					type: "item"
+					item: {
+						id: "create:mechanical_press"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0914FCB6DA37ADEA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+				"2EBE9B401A54744E"
+			]
+		}
+		{
+			id: "160243D65EE2F312"
+			x: 8.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "39768AC32E014741"
+					type: "item"
+					item: {
+						id: "create:whisk"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "411E1B0509C66FC1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"F1C20BC3429B12B7"
+			]
+		}
+		{
+			id: "1A3FB81EE775A6DB"
+			x: 10.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "49FBF3EBF1451509"
+					type: "item"
+					item: {
+						id: "create:mechanical_mixer"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "FC8ACF094DAE3FF5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+				"810DB856BC7C3D69"
+				"160243D65EE2F312"
+			]
+		}
+		{
+			id: "83AF78CF7EB817BD"
+			x: 6.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "75928135538781F4"
+					type: "item"
+					item: {
+						id: "create:millstone"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "75C97764043657E9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+				"810DB856BC7C3D69"
+			]
+		}
+	]
+}

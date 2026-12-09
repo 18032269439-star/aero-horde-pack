@@ -49,10 +49,10 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
+resourcePacks:["vanilla","mod_resources","file/航空尸潮汉化补丁.zip"]
 incompatibleResourcePacks:[]
 lastServer:
-lang:en_us
+lang:zh_cn
 chatVisibility:0
 chatOpacity:1.0
 chatLineSpacing:0.0
@@ -157,7 +157,6 @@ key_key.tentaworks.settings:key.keyboard.unknown
 key_key.tentaworks.toggle:key.keyboard.unknown
 key_key.tentaworks.grab:key.keyboard.y
 key_key.tentaworks.furl:key.keyboard.unknown
-key_key.goreandmore_redux.settings:key.keyboard.f10
 key_key.parcool.fast_move:key.keyboard.left.control
 key_key.parcool.crawl:key.keyboard.unknown
 key_key.parcool.hang:key.mouse.right
@@ -203,3 +202,5 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+key_key.gd656killicon.open_config:key.keyboard.home
+key_key.gd656killicon.open_scoreboard:key.keyboard.end

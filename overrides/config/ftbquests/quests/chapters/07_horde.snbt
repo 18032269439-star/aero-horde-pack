@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_horde"
+	group: ""
+	icon: {
+		id: "minecraft:zombie_head"
+	}
+	id: "5BBF2B57F09B67A9"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "569C81B174EF71F7"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "196B12DB9261DDD8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4B0C1B175DF3E365"
+					type: "item"
+					item: {
+						id: "aerohordecure:empty_syringe"
+						count: 1L
+					}
+					count: 2L
+				}
+			]
+			dependencies: [
+				"C5E86B233A1A317F"
+			]
+		}
+		{
+			id: "7EA071E90985EDAE"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "9C6F777EAE92742C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "DCBB8A46B8DA3C64"
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1L
+					}
+					count: 32L
+				}
+				{
+					id: "2159545BDE7D0DCC"
+					type: "item"
+					item: {
+						id: "minecraft:shield"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"569C81B174EF71F7"
+			]
+		}
+		{
+			id: "4A960C7CAFBE4DBC"
+			x: 4.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "70104556B909FECD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "648B09328D684668"
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1L
+					}
+					count: 16L
+				}
+				{
+					id: "509D6D1398A5BE6B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			dependencies: [
+				"7EA071E90985EDAE"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+	]
+}

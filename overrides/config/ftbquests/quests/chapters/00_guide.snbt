@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_guide"
+	group: ""
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "4AEED64ACA7825FE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C720FD602CBDE078"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "00442A30215D3DF8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "415B0917B672CEBA"
+					type: "item"
+					item: {
+						id: "minecraft:bread"
+						count: 1L
+					}
+					count: 8L
+				}
+				{
+					id: "F14B492A26DB3307"
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 1L
+					}
+					count: 16L
+				}
+				{
+					id: "CDA2BCFDEA35F966"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+		}
+		{
+			id: "016668F88DDEABA7"
+			x: 2.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "56385E14F780E286"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0A000862BC87ADB7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"C720FD602CBDE078"
+			]
+		}
+		{
+			id: "7DF8AD19906F34CD"
+			x: 2.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "9DF2140436A1BBB7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D249F46BE8C2E56"
+					type: "xp"
+					xp: 10
+				}
+			]
+			dependencies: [
+				"C720FD602CBDE078"
+			]
+		}
+		{
+			id: "496E6B974C865012"
+			x: 4.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "4ECF31E3F382B9C8"
+					type: "item"
+					item: {
+						id: "aerohordecure:empty_syringe"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "F4F5ACF443B22A18"
+					type: "item"
+					item: {
+						id: "minecraft:iron_nugget"
+						count: 1L
+					}
+					count: 16L
+				}
+				{
+					id: "C900F12E6E65BA9C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"C720FD602CBDE078"
+			]
+		}
+		{
+			id: "8F3A1C2E9D4B7065"
+			x: 4.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "A91C4E7B2F5D8031"
+					type: "item"
+					item: {
+						id: "aerohordecure:infection_essence"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "B04D8A1E6C3F9257"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"C720FD602CBDE078"
+			]
+		}
+		{
+			id: "7E2B0D1F8C3A6954"
+			x: 6.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "C15E9B2A7D4F0368"
+					type: "item"
+					item: {
+						id: "aerohordecure:antidote_medium"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "D26F0C3B8E5A1479"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1L
+					}
+					count: 8L
+				}
+				{
+					id: "E37A1D4C9F6B2580"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"8F3A1C2E9D4B7065"
+			]
+		}
+		{
+			id: "F04B5A756FACE6A0"
+			x: 8.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "39C4730A0D5FCBC3"
+					type: "item"
+					item: {
+						id: "aerohordecure:antidote"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "F0B58E0319E71908"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"7E2B0D1F8C3A6954"
+			]
+		}
+		{
+			id: "C5E86B233A1A317F"
+			x: 10.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "7DD7C67165AC624B"
+					type: "item"
+					item: {
+						id: "aerohordecure:antidote_syringe"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3AFF693083ED4ED6"
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1L
+					}
+					count: 4L
+				}
+				{
+					id: "D79A513FD6E2C800"
+					type: "xp"
+					xp: 25
+				}
+			]
+			dependencies: [
+				"F04B5A756FACE6A0"
+				"496E6B974C865012"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "358B07E61A9062BC"
+			x: 4.0d
+			y: 2.5d
+			tasks: [
+				{
+					id: "9BC9F246334F7DBB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "DAB9215A7FBF0EF9"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1L
+					}
+					count: 8L
+				}
+				{
+					id: "79A7D4A3A9057891"
+					type: "item"
+					item: {
+						id: "minecraft:red_bed"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"C720FD602CBDE078"
+			]
+		}
+	]
+}

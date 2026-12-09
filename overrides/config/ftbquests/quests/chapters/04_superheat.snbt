@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_superheat"
+	group: ""
+	icon: {
+		id: "create:blaze_cake"
+	}
+	id: "F4E382A36A48013A"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "CA1F50DF7C54AE92"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "8D2F555D4A6274D7"
+					type: "item"
+					item: {
+						id: "create:empty_blaze_burner"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "176EA27667FC3CB7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+		{
+			id: "1B5F1C2ADA3E2328"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "0E54CB3395B89FC9"
+					type: "item"
+					item: {
+						id: "create:blaze_burner"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "DB8A36F377ADD825"
+					type: "xp"
+					xp: 25
+				}
+			]
+			dependencies: [
+				"CA1F50DF7C54AE92"
+			]
+		}
+		{
+			id: "38621A0EFDD57023"
+			x: 4.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "23144C21A06CEBA1"
+					type: "item"
+					item: {
+						id: "create:blaze_cake"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2E50214EBB6A9904"
+					type: "xp"
+					xp: 30
+				}
+			]
+			dependencies: [
+				"1B5F1C2ADA3E2328"
+				"1A3FB81EE775A6DB"
+				"C33D529586A8BB3D"
+			]
+		}
+		{
+			id: "C8EB4F7B9B68DA0C"
+			x: 4.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "97CF49E812906825"
+					type: "item"
+					item: {
+						id: "createaddition:straw"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3969C27368012BFC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"1B5F1C2ADA3E2328"
+			]
+		}
+		{
+			id: "387C62575B32D9B0"
+			x: 6.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "BA23FAB4672CFDD4"
+					type: "item"
+					item: {
+						id: "createaddition:bioethanol_bucket"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4D593966944D41C5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			dependencies: [
+				"D7D7A11DFC577155"
+				"1A3FB81EE775A6DB"
+				"30E59D9DDE7EF02A"
+			]
+		}
+		{
+			id: "F27D643FFA56A436"
+			x: 8.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "0A74F82F33EA3528"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "F201BA75E6FD7B64"
+					type: "xp"
+					xp: 35
+				}
+			]
+			dependencies: [
+				"C8EB4F7B9B68DA0C"
+				"387C62575B32D9B0"
+				"1B5F1C2ADA3E2328"
+			]
+			shape: "hexagon"
+			size: 1.5d
+		}
+		{
+			id: "899A51687582530D"
+			x: 10.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "CE9FD5A2114EF662"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "95FD354CC6EA7EE0"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1L
+					}
+					count: 2L
+				}
+			]
+			dependencies: [
+				"38621A0EFDD57023"
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+		{
+			id: "723811442DDC314E"
+			x: 10.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "F7D85C5CA79DB07A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D3910CC8CB9FA31"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"38621A0EFDD57023"
+				"E60DAE5FFBFD1E0E"
+			]
+		}
+	]
+}

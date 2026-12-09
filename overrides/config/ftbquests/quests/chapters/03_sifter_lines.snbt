@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_sifter_lines"
+	group: ""
+	icon: {
+		id: "createsifter:sifter"
+	}
+	id: "815173F12D39425D"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04514C50078CE52B"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "22067AC17F2F91F8"
+					type: "item"
+					item: {
+						id: "createsifter:sifter"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7059D15B05D2850A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+				"810DB856BC7C3D69"
+			]
+		}
+		{
+			id: "6ABDCFD0C2D9FEDD"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "15589A3D12B927ED"
+					type: "item"
+					item: {
+						id: "createsifter:string_mesh"
+						count: 1L
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6C6D974148BE6998"
+					type: "item"
+					item: {
+						id: "createsifter:andesite_mesh"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"04514C50078CE52B"
+			]
+		}
+		{
+			id: "30E59D9DDE7EF02A"
+			x: 4.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "F54076586E8CA509"
+					type: "item"
+					item: {
+						id: "create:cinder_flour"
+						count: 1L
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "E44768FBC9A02EBE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			dependencies: [
+				"83AF78CF7EB817BD"
+			]
+		}
+		{
+			id: "01ADBEC8C6AAF2FA"
+			x: 6.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "9D80E2963BDBA3B5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4C5AED6FC02F3208"
+					type: "item"
+					item: {
+						id: "minecraft:redstone"
+						count: 1L
+					}
+					count: 8L
+				}
+			]
+			dependencies: [
+				"30E59D9DDE7EF02A"
+				"1A3FB81EE775A6DB"
+				"C33D529586A8BB3D"
+			]
+		}
+		{
+			id: "7DCDE385EBC1CAB5"
+			x: 4.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "9E37939FCA061C9D"
+					type: "item"
+					item: {
+						id: "create:crushing_wheel"
+						count: 1L
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "310A24F0326296EA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			dependencies: [
+				"F8CA5461AFE346F8"
+			]
+		}
+		{
+			id: "24DE9B17BEA31BB9"
+			x: 6.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "9EF593F634E97B3E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2082EF38A32519F1"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_scrap"
+						count: 1L
+					}
+					count: 2L
+				}
+			]
+			dependencies: [
+				"7DCDE385EBC1CAB5"
+			]
+		}
+		{
+			id: "785615595376F876"
+			x: 8.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "74A5082A5A444387"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "8494E0D2AE776038"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1L
+					}
+				}
+			]
+			dependencies: [
+				"24DE9B17BEA31BB9"
+				"1A3FB81EE775A6DB"
+			]
+		}
+	]
+}

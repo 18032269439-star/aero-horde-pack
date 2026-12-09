@@ -1,0 +1,463 @@
+{
+	"chapter.318744862B63BBF8.title": "机械动力基础"
+	"chapter.46E9684D2988C7E8.title": "枪械"
+	"chapter.4AEED64ACA7825FE.title": "引导"
+	"chapter.5632C2975CCF8AD5.title": "航空与机甲"
+	"chapter.5BBF2B57F09B67A9.title": "尸潮生存"
+	"chapter.815173F12D39425D.title": "筛子与资源产线"
+	"chapter.894416FB0DA0AAEC.title": "动力与柴油"
+	"chapter.F4E382A36A48013A.title": "烈焰燃烧室超燃"
+	"quest.016668F88DDEABA7.quest_desc": [
+		"打开「选项 → 语言」，选 &a简体中文（中国）&r。"
+		"本包装有自动汉化（I18nUpdateMod），大部分模组都有中文。"
+		"切好后勾选完成。"
+	]
+	"quest.016668F88DDEABA7.quest_subtitle": "选项 → 语言"
+	"quest.016668F88DDEABA7.title": "切到简体中文"
+	"quest.01ADBEC8C6AAF2FA.quest_desc": [
+		"本包配方 &aaerohordecure:redstone_from_cinder_flour&r："
+		"动力搅拌机 + 搅拌盆，&e加热&r条件下：焰烬粉 ×2 + 荧石粉 → 红石 ×2。"
+		""
+		"荧石粉：下界荧石敲碎/粉碎。"
+		"加热：普通烈焰人燃烧室烧煤/木炭等即可（不必超燃）。"
+		"自己做成功后勾选。"
+	]
+	"quest.01ADBEC8C6AAF2FA.quest_subtitle": "加热混合"
+	"quest.01ADBEC8C6AAF2FA.title": "自定义：焰烬粉→红石"
+	"quest.04514C50078CE52B.quest_desc": [
+		"&6获取方式&r：上：木板|安山机壳|木板；中：木棍|齿轮|木棍；下：石头。"
+		"放入筛网后通动力，可筛沙砾/魂沙等（具体掉落见 JEI）。"
+	]
+	"quest.04514C50078CE52B.quest_subtitle": "Create Sifting"
+	"quest.04514C50078CE52B.title": "筛子"
+	"quest.078EACB982B2A46F.quest_desc": [
+		"&6获取方式&r：斜排：安山合金、传动杆、锌粒（见 JEI）。一次做 2 个。"
+		"锌：粉碎玄素/凝灰岩等或挖锌矿，再烧成锌锭拆粒。"
+	]
+	"quest.078EACB982B2A46F.quest_subtitle": "合金 + 传动杆 + 锌粒"
+	"quest.078EACB982B2A46F.title": "引擎活塞"
+	"quest.0D7AD401BC16AC6A.quest_desc": [
+		"&6获取方式&r：上传动杆、中安山机壳、下螺旋桨。"
+	]
+	"quest.0D7AD401BC16AC6A.quest_subtitle": "洗炼/烟熏也靠它"
+	"quest.0D7AD401BC16AC6A.title": "安山鼓风机"
+	"quest.160243D65EE2F312.quest_desc": [
+		"&6获取方式&r：安山合金居中上 + 铁板做成的「碗」形（见 JEI）。"
+		"铁板：铁锭用动力压力机压制（置物台上放铁锭）。"
+	]
+	"quest.160243D65EE2F312.quest_subtitle": "先压出铁板"
+	"quest.160243D65EE2F312.title": "搅拌器头"
+	"quest.1A3FB81EE775A6DB.quest_desc": [
+		"&6获取方式&r：上齿轮、中安山机壳、下搅拌器头。"
+		"对准搅拌盆；需要加热的配方要在盆下加热烈焰人燃烧室。"
+	]
+	"quest.1A3FB81EE775A6DB.quest_subtitle": "混合配方核心"
+	"quest.1A3FB81EE775A6DB.title": "动力搅拌机"
+	"quest.1B5F1C2ADA3E2328.quest_desc": [
+		"&6获取方式&r：手持空烈焰人燃烧室右键下界烈焰人，变成烈焰人燃烧室。"
+		"放在搅拌盆下方可提供加热；塞入烈焰蛋糕可超燃。"
+	]
+	"quest.1B5F1C2ADA3E2328.quest_subtitle": "右键空燃烧室打烈焰人"
+	"quest.1B5F1C2ADA3E2328.title": "捕获烈焰人"
+	"quest.1BD16689A8A27059.quest_desc": [
+		"本包装有 Create Aeronautics（及兼容层）。"
+		"飞船/气囊/推进结构请以 JEI 与模组图鉴为准；装配前先保证动力与螺旋桨/推进燃料（Create Propulsion 可烧乙醇等）。"
+		"做出可离地的航空结构或完成一次推进测试后勾选。"
+		"任务不写未核实的逐步零件清单，避免「先用后造」。"
+	]
+	"quest.1BD16689A8A27059.quest_subtitle": "Create Aeronautics"
+	"quest.1BD16689A8A27059.title": "航空学入门"
+	"quest.24DE9B17BEA31BB9.quest_desc": [
+		"配方 &aaerohordecure:crushing_ancient_debris&r："
+		"粉碎轮处理远古残骸 → 下界合金碎片（另有几率多掉碎片与经验粒）。"
+		"远古残骸在下界挖，或后续工厂产线。做成功后勾选。"
+	]
+	"quest.24DE9B17BEA31BB9.quest_subtitle": "出下界合金碎片"
+	"quest.24DE9B17BEA31BB9.title": "自定义：粉碎远古残骸"
+	"quest.2EBE9B401A54744E.quest_desc": [
+		"&6获取方式&r：两块安山合金竖排 → 8 根传动杆。"
+	]
+	"quest.2EBE9B401A54744E.quest_subtitle": "竖放两块安山合金"
+	"quest.2EBE9B401A54744E.title": "传动杆"
+	"quest.30E59D9DDE7EF02A.quest_desc": [
+		"&6获取方式&r：用碾磨机/粉碎轮处理下界岩等（见 JEI「焰烬粉」）。"
+		"后面混合红石要用到它。"
+	]
+	"quest.30E59D9DDE7EF02A.quest_subtitle": "红石产线原料"
+	"quest.30E59D9DDE7EF02A.title": "焰烬粉"
+	"quest.358B07E61A9062BC.quest_desc": [
+		"1. 天黑前挖洞/建屋，四周插满火把。"
+		"2. 尽快做出石镐→铁矿→铁甲；少挨打=少感染。"
+		"3. 早期远程用弓；有条件尽快造 TaCZ 枪械工作台。"
+		"4. 感染只能靠解毒针筒；听到夜潮别出门浪。"
+		"5. 进游戏前若显卡不稳，可先按桌面「修复锁频」习惯（玩家侧）。"
+		""
+		"准备好后勾选。"
+	]
+	"quest.358B07E61A9062BC.quest_subtitle": "亮灯、铁器、别硬刚尸群"
+	"quest.358B07E61A9062BC.title": "第一批生存建议"
+	"quest.38621A0EFDD57023.quest_desc": [
+		"1. 压实：鸡蛋 + 糖 + 焰烬粉 → 烈焰蛋糕胚（搅拌机/压力机配方见 JEI compacting）。"
+		"2. 注液：蛋糕胚 + 250mb 熔岩 → 烈焰蛋糕。"
+		"3. 把烈焰蛋糕&a右键&r普通烈焰人燃烧室 → 进入&6超燃&r。"
+		""
+		"&c只有这条和「吸管+生物乙醇」能超燃。&r煤/木/岩浆桶/柴油/汽油等只能加热。"
+	]
+	"quest.38621A0EFDD57023.quest_subtitle": "生存超燃两条路之一"
+	"quest.38621A0EFDD57023.title": "路线A：烈焰蛋糕超燃"
+	"quest.387C62575B32D9B0.quest_desc": [
+		"先做生物质：加热混合「植物类 + 植物油」（多种叶子/作物/花配方，见 JEI createaddition:biomass）。"
+		"再混合：糖 + 焰烬粉 + 生物质×2 → 生物乙醇（125mb）。"
+		"装桶得到生物乙醇桶。"
+	]
+	"quest.387C62575B32D9B0.quest_subtitle": "超燃液体燃料"
+	"quest.387C62575B32D9B0.title": "生物乙醇"
+	"quest.3FB4C21E938C34B9.quest_desc": [
+		"&6获取方式&r：安山合金 + 木桶 + 安山合金横排。"
+		"发酵：可发酵物（糖/苹果/马铃薯/甘蔗等）+ 骨粉 → 乙醇。"
+		"乙醇可驱动引擎；给带吸管燃烧室当液体燃料时按模组设定燃烧（超燃请走生物乙醇路线）。"
+	]
+	"quest.3FB4C21E938C34B9.quest_subtitle": "做乙醇"
+	"quest.3FB4C21E938C34B9.title": "大型发酵桶"
+	"quest.41A644193D7D05A6.quest_desc": [
+		"&6获取方式&r：3 木板横排 + 右下角安山合金。"
+		"奖励给你一个水车：传动杆居中 + 一圈木板。有流水就能自动出力。"
+	]
+	"quest.41A644193D7D05A6.quest_subtitle": "早期动力"
+	"quest.41A644193D7D05A6.title": "手摇曲柄"
+	"quest.496E6B974C865012.quest_desc": [
+		"&6获取方式&r：工作台竖排：铁粒 / 玻璃 / 铁粒。"
+		"得到「空针筒」。针筒用完会变回空针筒，不必每次重做。"
+	]
+	"quest.496E6B974C865012.quest_subtitle": "可重复使用"
+	"quest.496E6B974C865012.title": "做空针筒"
+	"quest.8F3A1C2E9D4B7065.quest_desc": [
+		"&6获取方式&r：击败 Champions &a星级精英&r僵尸类生物时，&a30%&r 概率掉落 1 个感染精华。"
+		"适用范围：僵尸、尸壳、溺尸、僵尸村民、僵尸猪灵（普通非精英不掉）。"
+		""
+		"1 个感染精华可在工作台炼成 &a10 个解毒剂培基&r。"
+	]
+	"quest.8F3A1C2E9D4B7065.quest_subtitle": "精英僵尸 30% 掉落"
+	"quest.8F3A1C2E9D4B7065.title": "获取感染精华"
+	"quest.7E2B0D1F8C3A6954.quest_desc": [
+		"&6获取方式&r：工作台：1 感染精华 → &a10 解毒剂培基&r。"
+		"中间材料来源：感染精华来自精英僵尸死亡掉落。"
+	]
+	"quest.7E2B0D1F8C3A6954.quest_subtitle": "1 精华 = 10 培基"
+	"quest.7E2B0D1F8C3A6954.title": "做解毒剂培基"
+	"quest.4A960C7CAFBE4DBC.quest_desc": [
+		"按照 Hordes 波次表，尸潮会在特定夜晚来袭。"
+		"守住基地或安全区，优先保命与解毒。"
+		"成功撑过一次夜潮后勾选（不必清图）。"
+	]
+	"quest.4A960C7CAFBE4DBC.quest_subtitle": "活着就是胜利"
+	"quest.4A960C7CAFBE4DBC.title": "撑过尸潮"
+	"quest.53B51168C6454433.quest_desc": [
+		"&6获取方式&r：铜板-铜锭-铜板横排 → 4 管道（也有竖排写法）。"
+		"铜板：铜锭用压力机压制。"
+	]
+	"quest.53B51168C6454433.quest_subtitle": "铜锭 + 铜板"
+	"quest.53B51168C6454433.title": "流体管道"
+	"quest.569C81B174EF71F7.quest_desc": [
+		"开局被打&a不会感染&r。感染概率随&a世界游戏天数&r线性升高："
+		"第 0 天 0%，到第 &a100&r 天升到基础 &c75%&r，之后固定 75%。"
+		"（一个游戏日=20 分钟现实时间；睡觉过夜会更快涨满。）"
+		"穿盔甲还能再降低概率。感染会随时间恶化。"
+		"&a唯一解药&r：解毒针筒按住右键。"
+		"解毒剂瓶子、金苹果、附魔金苹果统统无效。"
+		"读完勾选。"
+	]
+	"quest.569C81B174EF71F7.quest_subtitle": "0%→100天75%"
+	"quest.569C81B174EF71F7.title": "感染机制"
+	"quest.684A956F95E4A7D0.quest_desc": [
+		"Let it Walk 用关节单元、控制板、各类足部等组装步行机械（见 JEI：articulation_unit、control_board 等）。"
+		"按模组实际配方制作；本任务只要求你完成一台可活动的机甲/步行装置并勾选。"
+		"不要跳过机械动力基础直接抄未核实清单。"
+	]
+	"quest.684A956F95E4A7D0.quest_subtitle": "关节与控制板"
+	"quest.684A956F95E4A7D0.title": "机甲（Let it Walk）"
+	"quest.68F0C988B32B4E1D.quest_desc": [
+		"在枪械工作台做出任意一把枪和对应子弹。"
+		"手持枪：射击、&aR&r 换弹、瞄准键以控制设置为准。"
+		"本包含生死狙击/EMX/MS-Mobius/Far Cry/WaT 等枪包。"
+		"打过几发后勾选。"
+	]
+	"quest.68F0C988B32B4E1D.quest_subtitle": "换弹键 R"
+	"quest.68F0C988B32B4E1D.title": "开第一枪"
+	"quest.69D41312D8993309.quest_desc": [
+		"&6获取方式&r：安山合金居中，上下左右铁板。"
+		"也用于安山鼓风机（传动杆+安山机壳+螺旋桨）。"
+	]
+	"quest.69D41312D8993309.quest_subtitle": "风机与航空零件基础"
+	"quest.69D41312D8993309.title": "螺旋桨"
+	"quest.6ABDCFD0C2D9FEDD.quest_desc": [
+		"&6获取方式&r：一圈木棍，中心线。"
+		"奖励安山筛网：一圈木棍，中心安山合金。更好的筛网掉率更高。"
+	]
+	"quest.6ABDCFD0C2D9FEDD.quest_subtitle": "从最便宜的开始"
+	"quest.6ABDCFD0C2D9FEDD.title": "线筛网"
+	"quest.70469245EEA02ABB.quest_desc": [
+		"&6获取方式&r：上打火石，中：活塞|黄铜块|活塞，下：磨制黑石台阶|流体储罐|磨制黑石台阶。"
+		"黄铜：铜+锌用搅拌机加热混合（或见 JEI）。"
+		"输入植物油/柴油/汽油/乙醇等即可输出旋转动力。"
+		"&c注意&r：柴油、汽油、植物油等给烈焰人燃烧室只能「加热」，不能「超燃」。"
+	]
+	"quest.70469245EEA02ABB.quest_subtitle": "液体燃料动力"
+	"quest.70469245EEA02ABB.title": "柴油引擎"
+	"quest.723811442DDC314E.quest_desc": [
+		"配方 &aaerohordecure:netherite_ingot_from_factory&r："
+		"超燃压实：金锭×4 + 哭泣黑曜石×4 + 钻石×2 + 熔岩 250mb → 下界合金锭。"
+		"成功后勾选。"
+	]
+	"quest.723811442DDC314E.quest_subtitle": "超燃压实"
+	"quest.723811442DDC314E.title": "自定义：工厂下界合金"
+	"quest.751980F83F810F5E.quest_desc": [
+		"&6获取方式&r：木板框 + 中上铁锭（铁级弹药盒）。也有金/钻升级写法。"
+	]
+	"quest.751980F83F810F5E.quest_subtitle": "铁锭版即可"
+	"quest.751980F83F810F5E.title": "弹药盒"
+	"quest.785615595376F876.quest_desc": [
+		"配方 &aaerohordecure:netherite_ingot_mixing&r："
+		"搅拌机加热：下界合金碎片 ×4 + 金锭 ×4 → 下界合金锭。"
+		"比原版锻造台批量更友好。做成功后勾选。"
+	]
+	"quest.785615595376F876.quest_subtitle": "加热"
+	"quest.785615595376F876.title": "自定义：混合下界合金锭"
+	"quest.7DCDE385EBC1CAB5.quest_desc": [
+		"&6获取方式&r：机械合成器（Mechanical Crafter）5×5 图案（见 JEI）：安山合金、木板、石头拼成轮形，一次出 2 个。"
+		"机械合成器需要黄铜机壳 + 电子管，属于黄铜阶段。"
+		"两个粉碎轮对碾才能粉碎。"
+	]
+	"quest.7DCDE385EBC1CAB5.quest_subtitle": "机械合成（黄铜时期）"
+	"quest.7DCDE385EBC1CAB5.title": "粉碎轮"
+	"quest.7DF8AD19906F34CD.quest_desc": [
+		"&c精妙背包「打开背包」默认 B&r，与 ParCool 闪避/受身/墙跑冲突。"
+		"请到「控制」里把精妙背包打开键改到空闲键（例如 ' 或 ]）。"
+		""
+		"其他常用键："
+		"· FTB 连锁破坏：按住 &a`&r（Esc 下方）"
+		"· TaCZ 换弹：&aR&r（打开物品栏时 R 才是 JEI 配方）"
+		"· Xaero 世界地图常见为 &aM&r，可能和按需爬行冲突，进游戏后检查"
+		"· 不要改已经排好的枪械/跑酷/机甲键，只改新模组冲突项"
+		""
+		"看完勾选。"
+	]
+	"quest.7DF8AD19906F34CD.quest_subtitle": "先改冲突再开战"
+	"quest.7DF8AD19906F34CD.title": "重要按键（必看）"
+	"quest.7EA071E90985EDAE.quest_desc": [
+		"加高围墙、照明、准备弓/枪弹药。"
+		"背包留空位给战利品；至少一支解毒针筒。"
+		"Champions 星级精英与 Mutant Monsters 突变体更危险，优先远程风筝。"
+		"准备好勾选。"
+	]
+	"quest.7EA071E90985EDAE.quest_subtitle": "墙、灯、弹药、针筒"
+	"quest.7EA071E90985EDAE.title": "夜潮前准备"
+	"quest.810DB856BC7C3D69.quest_desc": [
+		"&6获取方式&r：传动杆 + 任意木板（无序）→ 齿轮。"
+		"大齿轮：传动杆 + 2 木板。"
+	]
+	"quest.810DB856BC7C3D69.quest_subtitle": "传动杆 + 木板"
+	"quest.810DB856BC7C3D69.title": "齿轮"
+	"quest.83AF78CF7EB817BD.quest_desc": [
+		"&6获取方式&r：上齿轮、中安山机壳、下石头。"
+		"可先用来磨物品；大型粉碎仍靠粉碎轮。"
+	]
+	"quest.83AF78CF7EB817BD.quest_subtitle": "早期粉碎"
+	"quest.83AF78CF7EB817BD.title": "碾磨机"
+	"quest.899A51687582530D.quest_desc": [
+		"配方 &aaerohordecure:diamond_from_coal_blocks&r："
+		"压力机 + 搅拌盆，&c超燃&r：煤块 ×4 → 钻石 ×1。"
+		"先完成超燃（烈焰蛋糕或吸管乙醇），再压。成功后勾选。"
+	]
+	"quest.899A51687582530D.quest_subtitle": "必须超燃压实"
+	"quest.899A51687582530D.title": "自定义：煤块→钻石"
+	"quest.A64E2AC621E54C4B.quest_desc": [
+		"&6获取方式&r：齿轮 + 流体管道（无序）。需要动力才能泵液体。"
+	]
+	"quest.A64E2AC621E54C4B.quest_subtitle": "管道 + 齿轮"
+	"quest.A64E2AC621E54C4B.title": "机械泵"
+	"quest.C19EA555DE93D37B.quest_desc": [
+		"&6获取方式&r：上 3 原木，中：铁锭|铁块|铁锭，下：铁锭 空 铁锭。"
+		"在工作台里用材料组装枪与配件；具体枪配方以工作台/JEI为准。"
+	]
+	"quest.C19EA555DE93D37B.quest_subtitle": "TaCZ 造枪入口"
+	"quest.C19EA555DE93D37B.title": "枪械工作台"
+	"quest.C33D529586A8BB3D.quest_desc": [
+		"&6获取方式&r：安山合金摆成：左右各一，下面三个（像小盆）。"
+		"上方放搅拌机或压力机才工作。"
+	]
+	"quest.C33D529586A8BB3D.quest_subtitle": "混合/压实的容器"
+	"quest.C33D529586A8BB3D.title": "动力搅拌盆（Basin）"
+	"quest.C5E86B233A1A317F.quest_desc": [
+		"&6获取方式&r：空针筒 + 解毒剂（无序合成），返还空玻璃瓶。"
+		"被感染后：手持解毒针筒&a按住右键注射&r，才会解除感染；用完变回空针筒。"
+		"随身至少带一支。"
+	]
+	"quest.C5E86B233A1A317F.quest_subtitle": "唯一解药"
+	"quest.C5E86B233A1A317F.title": "组装解毒针筒"
+	"quest.C720FD602CBDE078.quest_desc": [
+		"本整合包主题：&6机械动力航空/机甲&r + &cTaCZ 枪械&r + &4尸潮感染&r。"
+		""
+		"任务书一般会在进世界时自动出现在物品栏；如果没有："
+		"· 用 &a书&r + &a任意石头&r 合成 &e任务书&r（ftbquests:book）"
+		"· 或打开任务界面左侧的「应急物品」领取"
+		""
+		"右键任务书打开本界面，勾选完成本任务。"
+		""
+		"&e通用提示&r：物品栏悬停物品按 &aR&r 看配方、&aU&r 看用途（JEI）。"
+	]
+	"quest.C720FD602CBDE078.quest_subtitle": "先读这一章再动手"
+	"quest.C720FD602CBDE078.title": "欢迎来到航空尸潮"
+	"quest.C8EB4F7B9B68DA0C.quest_desc": [
+		"&6获取方式&r：机械动力：应用电能的轧机（Rolling Mill）轧制 &a纸&r 或 &a竹子&r → 吸管。"
+		"轧机配方见 JEI。"
+	]
+	"quest.C8EB4F7B9B68DA0C.quest_subtitle": "轧机轧纸或竹子"
+	"quest.C8EB4F7B9B68DA0C.title": "吸管"
+	"quest.CA1F50DF7C54AE92.quest_desc": [
+		"&6获取方式&r：铁板围住下界岩（十字：上下左右铁板，中间下界岩）。"
+	]
+	"quest.CA1F50DF7C54AE92.quest_subtitle": "铁板 + 下界岩"
+	"quest.CA1F50DF7C54AE92.title": "空烈焰人燃烧室"
+	"quest.CAE503686AC10325.quest_desc": [
+		"&6获取方式&r：上铜板、中木桶、下铜板。"
+	]
+	"quest.CAE503686AC10325.quest_subtitle": "铜板夹木桶"
+	"quest.CAE503686AC10325.title": "流体储罐"
+	"quest.D7D7A11DFC577155.quest_desc": [
+		"&6获取方式&r：动力压力机 + 搅拌盆，盆中放入任意 &a种子&r（c:seeds），压实配方产出植物油。"
+		"用桶装起得到植物油桶。植物油可作柴油引擎燃料，也是生物质配方材料。"
+	]
+	"quest.D7D7A11DFC577155.quest_subtitle": "压种子"
+	"quest.D7D7A11DFC577155.title": "植物油"
+	"quest.E60DAE5FFBFD1E0E.quest_desc": [
+		"&6获取方式&r：上传动杆、中安山机壳、下铁块。"
+		"对准下方的搅拌盆或置物台（Depot）使用。"
+		"本包用它压植物种子得植物油、压煤块做钻石（需超燃）等。"
+	]
+	"quest.E60DAE5FFBFD1E0E.quest_subtitle": "压板、压实、榨油"
+	"quest.E60DAE5FFBFD1E0E.title": "动力压力机"
+	"quest.F04B5A756FACE6A0.quest_desc": [
+		"&6获取方式&r：工作台无序：&a解毒剂培基&r + &a骨粉&r → 1 解毒剂。"
+		""
+		"&c注意&r：解毒剂不能喝，也&c不能&r解除感染；必须装进针筒。"
+		"金苹果/附魔金苹果在本包&c无效&r，也不再给免疫。"
+	]
+	"quest.F04B5A756FACE6A0.quest_subtitle": "培基加骨粉"
+	"quest.F04B5A756FACE6A0.title": "调解毒剂"
+	"quest.F1C20BC3429B12B7.quest_desc": [
+		"&6获取方式&r：安山岩 + 铁粒（2×2：铁粒/安山岩；安山岩/铁粒）。"
+		"也可用锌粒代替铁粒。安山岩：常见石头变种，挖山体或用造石机。"
+		"铁粒：铁锭放工作台拆，或淘沙/熔炉。"
+	]
+	"quest.F1C20BC3429B12B7.quest_subtitle": "机械动力的起点"
+	"quest.F1C20BC3429B12B7.title": "安山合金"
+	"quest.F27D643FFA56A436.quest_desc": [
+		"1. 对已捕获的烈焰人燃烧室使用吸管 → 变成「带吸管的烈焰人燃烧室」。"
+		"2. 倒入生物乙醇（桶或管道）→ 可超燃。"
+		""
+		"Create Addition 设定：生物乙醇等 biofuel 液体可超燃；普通乙醇燃烧但不走这条超燃叙事。"
+		"完成后勾选。"
+	]
+	"quest.F27D643FFA56A436.quest_subtitle": "浇生物乙醇超燃"
+	"quest.F27D643FFA56A436.title": "路线B：带吸管燃烧室"
+	"quest.F8CA5461AFE346F8.quest_desc": [
+		"&6获取方式&r：先把原木/木材去皮（斧），再手持安山合金&a右键&r去皮原木/去皮木，变成安山机壳。"
+		"不是工作台合成。"
+	]
+	"quest.F8CA5461AFE346F8.quest_subtitle": "右键贴上去"
+	"quest.F8CA5461AFE346F8.title": "安山机壳"
+	"quest.FF3524A0851DADDE.quest_desc": [
+		"&6获取方式&r：上两铜锭，下：铁锭 + 弹药盒。"
+		"产出的方块 ID 为 tacz:workbench_a（带弹药工作台数据）。"
+	]
+	"quest.FF3524A0851DADDE.quest_subtitle": "铜锭 + 铁锭 + 弹药盒"
+	"quest.FF3524A0851DADDE.title": "弹药工作台"
+	"chapter.75B577AFF37B9FEA.title": "黄铜与数字型采矿机"
+	"quest.471CE23377B11E7A.title": "锌锭"
+	"quest.471CE23377B11E7A.quest_subtitle": "挖锌矿再烧炼"
+	"quest.471CE23377B11E7A.quest_desc": [
+		"&6获取方式&r：主世界地下挖&a锌矿石&r（灰色石头上带浅绿斑点，Y 约 -60 到 70 都有），得到&a粗锌&r。"
+		"把粗锌放进熔炉或高炉烧炼 → &a锌锭&r。"
+		"省矿技巧：先用碾磨机或粉碎轮把粗锌粉碎成「粉碎锌矿石」，再烧炼，会多出一些。"
+	]
+	"quest.231C3631E37CA392.title": "黄铜锭"
+	"quest.231C3631E37CA392.quest_subtitle": "加热搅拌：铜 + 锌"
+	"quest.231C3631E37CA392.quest_desc": [
+		"&6获取方式&r：搅拌盆（Basin）下面放&a烈焰人燃烧室&r，往燃烧室里塞燃料（煤、木炭、木头都行）让它进入「加热」状态。"
+		"搅拌盆上方放&a动力搅拌机&r并通上动力，盆里放 &a铜锭 + 锌锭&r → 2 个黄铜锭。只要「加热」，不需要超燃。"
+		"本章一共大约要 8 个黄铜锭：采矿机 2、黄铜机壳 1、黄铜漏斗 1、黄铜手要压 4 块黄铜板。"
+	]
+	"quest.49E50208852EB37C.title": "黄铜机壳"
+	"quest.49E50208852EB37C.quest_subtitle": "右键贴上去"
+	"quest.49E50208852EB37C.quest_desc": [
+		"&6获取方式&r：先用斧头右键原木把它去皮，再手持&a黄铜锭右键去皮原木&r（或去皮木头）→ 黄铜机壳。"
+		"不是工作台合成。"
+	]
+	"quest.58C0B9CA0E08F564.title": "磨制玫瑰石英"
+	"quest.58C0B9CA0E08F564.quest_subtitle": "石英 + 红石，再用砂纸磨"
+	"quest.58C0B9CA0E08F564.quest_desc": [
+		"&6获取方式&r："
+		"1）&a玫瑰石英&r：工作台无序放 1 个下界石英 + 8 个红石粉（下界石英在下界挖石英矿）。"
+		"2）&a砂纸&r：工作台无序放 1 张纸 + 1 个沙子。"
+		"3）主手拿砂纸、副手拿玫瑰石英，&a按住右键&r打磨 → 磨制玫瑰石英（也可以让动力布置器拿着砂纸自动磨）。"
+	]
+	"quest.3B1756BAB61EA2A0.title": "电子管"
+	"quest.3B1756BAB61EA2A0.quest_subtitle": "磨制玫瑰石英 + 铁板"
+	"quest.3B1756BAB61EA2A0.quest_desc": [
+		"&6获取方式&r："
+		"&a铁板&r：铁锭放在置物台或传送带上，用动力压力机压。"
+		"&a电子管&r：工作台竖排，上 磨制玫瑰石英，下 铁板 → 1 个。"
+		"需要 4 个：采矿机 2 个、黄铜漏斗 1 个、动力布置器 1 个。"
+	]
+	"quest.1DF3079C0F7905EA.title": "动力布置器"
+	"quest.1DF3079C0F7905EA.quest_subtitle": "做精密构件要用"
+	"quest.1DF3079C0F7905EA.quest_desc": [
+		"&6获取方式&r："
+		"&a黄铜板&r：黄铜锭用动力压力机压（需要 4 块）。"
+		"&a黄铜手&r：工作台，第 1 行中间 安山合金，第 2 行 3 块黄铜板，第 3 行中间 1 块黄铜板。"
+		"&a动力布置器&r：工作台竖排，上 电子管，中 安山机壳，下 黄铜手。"
+	]
+	"quest.4042F0CB5E3E2F7A.title": "精密构件"
+	"quest.4042F0CB5E3E2F7A.quest_subtitle": "序列组装：齿轮 → 大齿轮 → 铁粒 ×5 轮"
+	"quest.4042F0CB5E3E2F7A.quest_desc": [
+		"&6获取方式&r：「序列组装」，在 JEI 里查精密构件按 R 能看到完整流程。"
+		"1）&a金板&r：金锭用动力压力机压。"
+		"2）把金板放到传送带或置物台上，让&a动力布置器&r依次装上：&a齿轮 → 大齿轮 → 铁粒&r，这算 1 轮。"
+		"3）同一个半成品要走完 &a5 轮&r才变成精密构件。常见做法：一条传送带上排 3 台布置器（分别拿齿轮、大齿轮、铁粒），首尾用漏斗/传送带绕回去。"
+		"&c注意&r：有一定几率失败，得到金板、齿轮、铁锭、钟等废料，属于正常。"
+	]
+	"quest.7960B0D5DF8C08D6.title": "动力钻头"
+	"quest.7960B0D5DF8C08D6.quest_subtitle": "安山合金 + 铁锭 + 安山机壳"
+	"quest.7960B0D5DF8C08D6.quest_desc": [
+		"&6获取方式&r：工作台，第 1 行中间 安山合金；第 2 行 安山合金 / 铁锭 / 安山合金；第 3 行中间 安山机壳。"
+		"采矿机要 2 个。"
+	]
+	"quest.37910B92A82108A6.title": "黄铜漏斗"
+	"quest.37910B92A82108A6.quest_subtitle": "一次出 2 个"
+	"quest.37910B92A82108A6.quest_desc": [
+		"&6获取方式&r：工作台竖排，上 电子管，中 黄铜锭，下 &a干海带&r（海带放熔炉烤）→ 2 个黄铜漏斗。"
+	]
+	"quest.32E7A2DF0AADAFCB.title": "数字型采矿机"
+	"quest.32E7A2DF0AADAFCB.quest_subtitle": "自动挖矿（可用应力驱动）"
+	"quest.32E7A2DF0AADAFCB.quest_desc": [
+		"&6配方&r（工作台）："
+		"第 1 行：精密构件 / 电子管 / 精密构件"
+		"第 2 行：动力钻头 / 黄铜机壳 / 动力钻头"
+		"第 3 行：黄铜锭 / 黄铜漏斗 / 黄铜锭"
+		""
+		"移植自通用机械（Mekanism）的数字型采矿机：在以它为中心的正方形区域里，按过滤器自动把方块挖出来，放进它头顶的箱子。"
+		"正面朝你，&a背面是传动杆接口&r。"
+	]
+	"quest.6470E16AA235B11B.title": "让采矿机转起来"
+	"quest.6470E16AA235B11B.quest_subtitle": "应力或电力二选一"
+	"quest.6470E16AA235B11B.quest_desc": [
+		"&6用应力（推荐）&r：传动杆接到采矿机&a背面&r。至少 &a16 RPM&r 才工作，转速越高越快，&a256 RPM&r 满速（每 2 tick 挖 1 块 = 每秒 10 块）。"
+		"应力消耗 &a8 SU/RPM&r（256 RPM 时 2048 SU）。应力过载时会停下，界面显示「应力过载」。"
+		"&6用电&r：任何能输出 FE 的东西（比如机械动力附属的交流发电机）接到采矿机任意面。每挖 1 块耗 200 FE，速度相当于 128 RPM。没有应力时自动改用电。"
+		""
+		"&6快速上手&r：头顶放一个箱子 → 右键采矿机 → 点「矿石预设」→ 点「启动」。"
+		"范围默认半径 10、从世界底部挖到采矿机下面一格；精准采集让矿石原样掉落（速度减半/耗电翻倍）。"
+		"弄好并看到它开始挖矿后勾选完成。"
+	]
+}
