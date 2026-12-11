@@ -1,18 +1,18 @@
 # 航空机甲×枪械×尸潮整合包（MC 1.21.1 NeoForge）
 
-当前版本：**1.1.8**　｜　Minecraft 1.21.1　｜　NeoForge 21.1.265　｜　机械动力（Create）锁定 6.0.10
+当前版本：**1.1.9**　｜　Minecraft 1.21.1　｜　NeoForge 21.1.265　｜　机械动力（Create）锁定 6.0.10
 
 机械动力航空学 + Sable 物理 + Let it Walk 机甲 + TaCZ 枪械（生死狙击 / EMX 电磁 / MS-Mobius / Far Cry / Weapons and Tactics 枪包）+ The Hordes 尸潮 + Champions 星级精英 + Mutant Monsters 突变体，另含 JEI、Jade、精妙存储与背包、Xaero 地图、FTB 任务书、性能优化等常用模组。
 
 ## 本仓库是什么
 
-本仓库是整合包 1.1.8 的**完整文件**：发布用的整合包文件、随包附带的全部配置和自制内容、以及两个自制模组的源代码。
+本仓库是整合包 1.1.9 的**完整文件**：发布用的整合包文件、随包附带的全部配置和自制内容、以及两个自制模组的源代码。
 第三方模组和枪包（由清单从 Modrinth / CurseForge 下载的那些）不放在仓库里，安装时由启动器自动下载。
 
 ### 目录结构
 
 ```
-AeroHordePack-1.1.8.mrpack   发布版整合包文件（PCL 可直接导入），约 2.3 MB
+AeroHordePack-1.1.9.mrpack   发布版整合包文件（PCL 可直接导入），约 2.3 MB
 modrinth.index.json          整合包清单：66 个第三方文件的下载地址（Modrinth CDN / CurseForge 直链）、校验值、大小
 overrides/                   随整合包落地到游戏目录的文件（与 .mrpack 里的 overrides/ 一致）
   options.txt                  预先排好的键位和设置（含击杀图标 Home / End 键位）
@@ -29,7 +29,7 @@ overrides/                   随整合包落地到游戏目录的文件（与 .m
 custom-mods/                 两个自制模组的源代码（NeoForge 1.21.1，Gradle）
   aerohordecure/               航空尸潮解毒 1.0.4 源码（含 3 个火药配方）
   aerominer/                   数字型采矿机 1.0.1 源码
-build.py                     组装脚本：用仓库内容重新组装 .mrpack（输出 AeroHordePack-1.1.8.rebuilt.mrpack，不覆盖发布版）
+build.py                     组装脚本：用仓库内容重新组装 .mrpack（输出 AeroHordePack-1.1.9.rebuilt.mrpack，不覆盖发布版）
 custom-files.sha256.txt      自制/修改过的二进制文件及发布版 .mrpack 的 SHA256 校验值
 ```
 
@@ -41,13 +41,20 @@ custom-files.sha256.txt      自制/修改过的二进制文件及发布版 .mrp
 
 ## 安装（PCL 启动器）
 
-1. 下载仓库根目录的 `AeroHordePack-1.1.8.mrpack`（或在 Releases 页面下载 v1.1.8 附件）。
+1. 下载仓库根目录的 `AeroHordePack-1.1.9.mrpack`（或在 Releases 页面下载 v1.1.9 附件）。
 2. 把它拖进 PCL 窗口，或在「下载 → 整合包 → 导入」里选它。
 3. 启动器会自动安装 NeoForge 21.1.265，并按清单下载全部第三方模组和枪包，同时放入 `overrides/` 里的配置和自制内容。
 
 也可以手动安装：先装好 NeoForge 21.1.265 的 1.21.1 实例，把 `overrides/` 里的内容复制到该实例的游戏目录，再按 `modrinth.index.json` 里的地址下载各个模组和枪包放到对应位置。
 
 ## 更新记录
+
+### 1.1.9
+- **修复「你感到了恐惧，你无法入睡」却没有尸潮的问题**：`config/hordes-common.toml` 里 `hordeEventByPlayerTime` 由 `true` 改为 `false`（尸潮改按世界时间计算）。
+  原因：尸潮模组 The Hordes 1.6.3f 在「按玩家游戏时间」模式下，判断能不能睡觉用的是「游玩时间 + 睡觉跳过的时间」，判断尸潮何时开始用的却是只算实际游玩的统计时间，两个计时越睡越对不上，结果就是不让睡觉、尸潮又不来。改成世界时间后两处用同一个时钟。
+  改后表现（测试副本实测）：普通夜晚可正常睡觉；尸潮进行中睡觉会提示恐惧；若在尸潮日（世界第 10、20 天……）傍晚睡觉跳过了夜晚，这次尸潮顺延到第二天夜里，那晚提示恐惧、午夜准时来尸潮。
+  老存档注意：存档里记着下一次尸潮日；改后若世界天数已超过它，会在接下来的午夜（0 点）连着补发尸潮，补到追平为止（约「世界天数 ÷ 10」次，补发期间的夜里不能睡觉）。
+- 其余内容与 1.1.8 完全相同。
 
 ### 1.1.8
 - **修复生死狙击枪包**：新版枪械工坊（TaCZ）下枪械工作台/军火库读不出来、造不出枪的问题。清单里不再下载旧版，改用随包的修复版。

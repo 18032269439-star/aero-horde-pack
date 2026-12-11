@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""用本仓库内容重新组装整合包文件 AeroHordePack-1.1.8.rebuilt.mrpack（输出另存，不覆盖发布版）。
+"""用本仓库内容重新组装整合包文件 AeroHordePack-1.1.9.rebuilt.mrpack（输出另存，不覆盖发布版）。
 用法: python3 build.py  (在仓库根目录运行, 需要 Python 3)
 
 4 个自制/修改过的二进制文件（见 custom-files.sha256.txt）现在也在 git 仓库的 overrides/ 里。
 overrides/config/hordes/ 下另有 17 个“尸潮配置参考副本”（尸潮模组自带的默认文本），
-发布的 1.1.8 .mrpack 里没有它们，所以本脚本会跳过，保证重建出的文件与发布版内容一致。
-仓库根目录的 AeroHordePack-1.1.8.mrpack 就是发布版。"""
+发布的 1.1.9 .mrpack 里没有它们，所以本脚本会跳过，保证重建出的文件与发布版内容一致。
+仓库根目录的 AeroHordePack-1.1.9.mrpack 就是发布版。"""
 import os, sys, zipfile, hashlib, re
 
 # 仓库里保留、但不放进发布 .mrpack 的尸潮配置参考副本
@@ -30,7 +30,7 @@ REFERENCE_ONLY = {
 }
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "AeroHordePack-1.1.8.rebuilt.mrpack")  # 不覆盖仓库里的发布版
+OUT = os.path.join(HERE, "AeroHordePack-1.1.9.rebuilt.mrpack")  # 不覆盖仓库里的发布版
 
 missing = []
 for line in open(os.path.join(HERE, "custom-files.sha256.txt"), encoding="utf-8"):
@@ -44,7 +44,7 @@ for line in open(os.path.join(HERE, "custom-files.sha256.txt"), encoding="utf-8"
     if hashlib.sha256(open(p, "rb").read()).hexdigest() != want:
         sys.exit("校验失败（文件与发布版不一致）: " + rel)
 if missing:
-    sys.exit("缺少自制文件（可从仓库根目录的 AeroHordePack-1.1.8.mrpack 里解出 overrides/ 对应文件）:\n  " + "\n  ".join(missing))
+    sys.exit("缺少自制文件（可从仓库根目录的 AeroHordePack-1.1.9.mrpack 里解出 overrides/ 对应文件）:\n  " + "\n  ".join(missing))
 
 with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(os.path.join(HERE, "modrinth.index.json"), "modrinth.index.json")
