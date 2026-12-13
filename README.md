@@ -35,9 +35,9 @@ custom-files.sha256.txt      自制/修改过的二进制文件及发布版 .mrp
 ```
 
 说明：
-- `overrides/config/hordes/` 里除了整合包实际附带的 3 个改动文件（波次表 `tables/default.json`、`immunity_items.json`、`infection_cures.json`）之外，
-  还放了尸潮模组自带的其余默认配置文本作为参考副本，方便查看；发布的 .mrpack 里没有这些参考副本，`build.py` 组装时会跳过它们。
-- 尸潮模组自带的贴图和音效没有放进仓库（属于第三方模组内容，游戏运行时由模组自己生成）。
+- `overrides/config/hordes/` 是尸潮配置的完整一套（36 个文件，含版本标记 `hordes-info.json`、贴图和音效），整套随整合包一起发布。
+  不能只带改动过的 3 个文件（波次表 `tables/default.json`、`immunity_items.json`、`infection_cures.json`）：
+  尸潮模组找不到版本标记文件时，会把已有配置备份后删掉、重新生成默认配置，改动会被冲掉。
 - 自制模组源码编译时需要的第三方依赖 jar（尸潮、机械动力、JEI 等）没有放进仓库，需要自己放进各自的 `libs/` 文件夹。
 
 ## 安装（PCL 启动器）
@@ -52,6 +52,7 @@ custom-files.sha256.txt      自制/修改过的二进制文件及发布版 .mrp
 
 ### 1.1.10
 - **新增三角洲刀包**（DeltaForce Melee Pack 0.2.0 的 1.21.1 NeoForge 适配版）：11 把近战刀，含「北极星」，在枪械工作台制作，靠绿葡萄（LRTactical）刀包系统。
+- **尸潮配置整套随包**：修复全新安装时自定义波次/解毒规则会被尸潮模组重新生成的默认配置冲掉的问题。
 
 ### 1.1.9
 - **修复「你感到了恐惧，你无法入睡」却没有尸潮的问题**：`config/hordes-common.toml` 里 `hordeEventByPlayerTime` 由 `true` 改为 `false`（尸潮改按世界时间计算）。

@@ -3,4 +3,4 @@ bda8fe01183212c06e8f8315b1fd8d8274decac5dddc55495b59222f2f6e4232  overrides/mods
 7eff602082187805135ae2170d193a48cc15db010e6a9edc9d3a5d2ca32e4d67  overrides/resourcepacks/航空尸潮汉化补丁.zip  (110407 bytes)
 a5cebea08e5ac7639500c3f8b5ac70f580530556bc3dd780c2fe950035e512df  overrides/tacz/[CC 0]生死狙击英雄级武器v1.4.1.zip  (2128880 bytes)
 fbc89c3b8e1de8b66aef162aff171a06da90617542c4e1b5daea5788b35fe673  overrides/mods/DeltaForce-Melee-Pack-0.2.0-neoforge.jar  (9828476 bytes)
-c7fee0c2ff154f6481a5eba46f9dbe5d74a4e47b47b8e88e8581deb68b0b9ee3  AeroHordePack-1.1.10.mrpack  (12106557 bytes)
+717bf52999961757317a5c557a3f62b599c700c2d41aa35560b09a526994c1e2  AeroHordePack-1.1.10.mrpack  (12202981 bytes)
